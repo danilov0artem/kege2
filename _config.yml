@@ -6,9 +6,8 @@ description: >-
 url: https://kege2.ru
 lang: ru
 
-# Общий движок (шаблоны, стили, скрипты) — репозиторий tasks-engine.
-# Изменения движка попадают сюда при следующей сборке сайта.
-remote_theme: danilov0artem/tasks-engine
+# Шаблоны, стили и скрипты хранятся в _layouts, _includes и assets этого сайта.
+theme: null
 
 news_channel:
   url: https://t.me/teacher_artem_ege
@@ -18,6 +17,7 @@ contacts:
   vk: https://vk.com/d_artem
   telegram: https://t.me/Danilov_artem_s
 
+# Параметры загрузки задач для assets/js/task-page.js.
 tasks_engine:
   api_base: https://api.kege2.ru
   default_source: kompege
@@ -31,8 +31,6 @@ exclude:
   - vendor
   - tools
   - serve.sh
-  - _config.local.yml
 
 plugins:
-  - jekyll-remote-theme
   - jekyll-sitemap
